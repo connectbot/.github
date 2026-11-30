@@ -19,7 +19,7 @@
     "repository_id": 1436515323,
     "workflow": ".github/workflows/bathysign-finalize.yml"
   },
-  "policy_hash": "a7a368b3be29a3c54e2c151f4431fd2bd2516366be8fc811c574db58827bc7d5",
+  "policy_hash": "b6aec444eaee2d10b1554fcd839769b4005f6e2aa87e08d81ae9f031d046fcb6",
   "profiles": {
     "google": {
       "hybrid_min_sdk": null,
@@ -58,7 +58,7 @@
   ],
   "repository": "connectbot/connectbot",
   "repository_id": 123235,
-  "revision": 11,
+  "revision": 12,
   "trust_authority": {
     "authority": "sigstore-public",
     "bootstrap_sha256": "73747011d0857ada15479a16c4cae0f3ed03aac698b523b97e1de314ac9d9ca8",
