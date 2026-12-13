@@ -2,6 +2,8 @@
 
 ConnectBot is an open-source SSH and Mosh client for Android. This organization maintains the app, its user documentation, and the libraries that power its terminal and network connections.
 
+ConnectBot supports [post-quantum SSH on Android](https://connectbot.org/guides/post-quantum-ssh/) with hybrid ML-KEM-768/X25519 or SNTRUP761/X25519 key exchange and ML-DSA-44/Ed25519 signatures on compatible devices and servers.
+
 Find downloads, setup guides, and troubleshooting help on [connectbot.org](https://connectbot.org/).
 
 ## History
